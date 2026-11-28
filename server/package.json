@@ -1,0 +1,8 @@
+{
+  "name": "calbayog-events-api",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
