@@ -16,4 +16,4 @@ In a second terminal run `cd server` then `npm start`. No server dependencies ar
 - Local persistence: BookingsContext uses AsyncStorage and JSON stringify/parse; create/read/update/delete bookings.
 
 ## Backend distinction
-SineKampus uses Express/Prisma/PostgreSQL. This project uses Node HTTP and a JSON event catalog, with device-local booking CRUD. GET /health, GET /events, GET /events/:id. No accounts or shared booking database. Sample dates are retained from original.
+This project uses Node HTTP and a JSON event catalog, with device-local booking CRUD. GET /health, GET /events, GET /events/:id. No accounts or shared booking database. Sample dates are retained from original.
