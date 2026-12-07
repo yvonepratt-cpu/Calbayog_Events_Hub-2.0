@@ -33,10 +33,12 @@ export default function BuyTicketScreen({ route, navigation }) {
   // Use the event color or blue as the default
   const activeColor = event.accentColor || '#0066FF';
 
-  // Increase the number of tickets by 1
-  const increaseQuantity = () => {
+const increaseQuantity = () => {
+  // Increase quantity only if it is below 10
+  if (quantity < 10) {
     setQuantity(prev => prev + 1);
-  };
+  }
+};
 
   // Decrease tickets but do not go below 1
   const decreaseQuantity = () => {
